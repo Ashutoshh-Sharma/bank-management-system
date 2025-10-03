@@ -1,0 +1,12 @@
+[
+    {
+        "name": "Ashutosh Sharma",
+        "age": 20,
+        "email": "ashutosh@gmail.com",
+        "phone": "1234567890",
+        "address": "Jaipur",
+        "pin": 1234,
+        "account_number": "9529004157",
+        "balance": 2000.0
+    }
+]
